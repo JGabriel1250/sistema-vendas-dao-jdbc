@@ -123,7 +123,7 @@ public class SellerDaoJDBC implements SellerDao {
 
                 if (dep == null) {
                     dep = intantiateDepartment(rs);
-                    map.put(rs.getInt("DepartmentID"), dep);
+                    map.put(rs.getInt("DepartmentId"), dep);
                 }
 
                 Seller sep = intantiateSeller(rs, dep);
