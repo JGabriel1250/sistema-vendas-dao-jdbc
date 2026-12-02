@@ -1,6 +1,6 @@
 package model.dao;
 
-import model.entites.Department;
+import model.entitis.Department;
 
 import java.util.List;
 

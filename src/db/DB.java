@@ -35,7 +35,7 @@ public class DB {
 
     private static Properties loadproperties() {
 
-        try (FileInputStream fs = new FileInputStream("jdbc1/db.properties")) {
+        try (FileInputStream fs = new FileInputStream("db.properties")) {
             Properties props = new Properties();
             props.load(fs);
             return props;

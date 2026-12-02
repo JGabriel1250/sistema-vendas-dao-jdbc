@@ -1,7 +1,7 @@
 package model.dao.impl;
 
 import model.dao.DepartmentDao;
-import model.entites.Department;
+import model.entitis.Department;
 
 import java.util.List;
 

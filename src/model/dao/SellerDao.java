@@ -1,6 +1,6 @@
 package model.dao;
 
-import model.entites.Seller;
+import model.entitis.Seller;
 
 import java.util.List;
 

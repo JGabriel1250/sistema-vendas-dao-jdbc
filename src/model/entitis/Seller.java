@@ -1,4 +1,4 @@
-package model.entites;
+package model.entitis;
 
 import java.io.Serializable;
 import java.util.Date;
