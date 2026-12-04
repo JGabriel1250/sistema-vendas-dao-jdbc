@@ -2,6 +2,7 @@ package application;
 
 import model.dao.DaoFactory;
 import model.dao.SellerDao;
+import model.dao.impl.SellerDaoJDBC;
 import model.entitis.Department;
 import model.entitis.Seller;
 
@@ -34,5 +35,11 @@ public class Program {
         Seller newsSller = new Seller(null, "Greg", "greg@gmail.com", new Date(), 4000.0, dep);
         sellerDao.insert(newsSller);
         System.out.println("Inseted! New id = " + newsSller);
+
+        System.out.println("\n=== TEST 5: seller update =====");
+        seller = sellerDao.findyById(1);
+        seller.setNome("Martha Wine");
+        sellerDao.update(seller);
+        System.out.println("Update completed");
     }
 }
