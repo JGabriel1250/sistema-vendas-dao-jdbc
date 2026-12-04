@@ -5,6 +5,7 @@ import model.dao.SellerDao;
 import model.entitis.Department;
 import model.entitis.Seller;
 
+import java.util.Date;
 import java.util.List;
 
 public class Program {
@@ -28,5 +29,10 @@ public class Program {
         for (Seller sel: list) {
             System.out.println(sel);
         }
+
+        System.out.println("\n=== TEST 4: seller insert =====");
+        Seller newsSller = new Seller(null, "Greg", "greg@gmail.com", new Date(), 4000.0, dep);
+        sellerDao.insert(newsSller);
+        System.out.println("Inseted! New id = " + newsSller);
     }
 }
